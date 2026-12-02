@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "latestVersion": "1.6.2-beta.3",
-  "latestBuild": 27,
-  "releaseTag": "v1.6.2-beta.3",
+  "latestVersion": "1.7.0",
+  "latestBuild": 28,
+  "releaseTag": "v1.7.0",
   "minimumVersion": "1.6.0",
   "mandatory": false,
-  "channel": "beta",
+  "channel": "stable",
   "android": {
     "enabled": true,
-    "assetName": "PyroTakt-1.6.2-beta.3-android.apk"
+    "assetName": "Flamma-Noctis-v1.7.0.apk"
   },
   "windows": {
     "enabled": true,
-    "assetName": "PyroTakt-1.6.2-beta.3-windows-setup.exe"
+    "assetName": "Flamma-Noctis-Setup-v1.7.0.exe"
   },
   "releaseNotes": [
-     "E-Zünder-Längen und Verlängerungsdraht direkt im Zündplan",
-    "Materialbedarf wird automatisch aus dem Zündplan abgeleitet",
-    "Globaler Auto-Zeit-Modus und manuelle Triggerzeiten",
-    "Hundertstelsekunden-Unterstützung",
-    "Kanalblock-Bearbeitung und Drag & Drop stabilisiert",
-    "WLAN-/Drive-Sync ohne unnötiges Ping-Pong",
-    "Such-/Grauschleier-Bug behoben",
-    "COBRA-Export um fehlende Kopfzeilen ergänzt",
-    "Weitere PDF-, UI- und Stabilitätskorrekturen"
+    "Aus PyroTakt wird Flamma Noctis!",
+    "Erster offizieller Release fuer Windows und Android.",
+    "Zentrale Hersteller- und Community-Datenbank.",
+    "Community-Artikeleinreichungen und Artikelkorrekturen.",
+    "Erweiterte Artikelklassen und Kategorien.",
+    "Detailliertes Synchronisationsprotokoll mit Aenderungsvorschau.",
+    "Verbesserte WLAN- und Google-Drive-Synchronisation.",
+    "Verbesserte Bestands- und Projektverwaltung.",
+    "Zahlreiche Layoutkorrekturen und Stabilitaetsverbesserungen."
   ]
 }
